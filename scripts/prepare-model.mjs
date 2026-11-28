@@ -1,21 +1,35 @@
 import { createReadStream } from 'node:fs'
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises'
 import { createInterface } from 'node:readline'
 import { gzip } from 'node:zlib'
 import { promisify } from 'node:util'
-import sharp from 'sharp'
 
 const source = new URL('../public/OBJ/Model_0/', import.meta.url)
+const sourceMesh = new URL('merge.obj', source)
 const output = new URL('../scene-assets/model/', import.meta.url)
 const manifest = new URL('manifest.json', output)
 
-if (!process.argv.includes('--force')) {
-  const existing = await readFile(manifest).catch((error) => {
+async function ifPresent(operation) {
+  return operation.catch((error) => {
     if (error.code !== 'ENOENT') throw error
   })
-  if (existing) process.exit(0)
 }
 
+if (!process.argv.includes('--force')) {
+  const existing = await ifPresent(readFile(manifest, 'utf8'))
+  if (existing) {
+    const { tiles } = JSON.parse(existing)
+    const filenames = tiles.flatMap(({ geometry, texture }) => [geometry, texture])
+    const files = await Promise.all(filenames.map((file) => ifPresent(stat(new URL(file, output)))))
+    if (files.length && files.every((file) => file?.isFile() && file.size > 0)) process.exit(0)
+  }
+}
+
+if (!(await ifPresent(stat(sourceMesh)))?.isFile()) {
+  throw new Error('Model assets are missing or regeneration was requested. Restore scene-assets/model from Git or provide public/OBJ/Model_0/merge.obj to regenerate it.')
+}
+
+const { default: sharp } = await import('sharp')
 const compress = promisify(gzip)
 const materials = new Map()
 let materialName
@@ -32,7 +46,7 @@ const max = [-Infinity, -Infinity, -Infinity]
 const summit = [0, 0, -Infinity]
 const tiles = []
 const lines = createInterface({
-  input: createReadStream(new URL('merge.obj', source)),
+  input: createReadStream(sourceMesh),
   crlfDelay: Infinity,
 })
 let vertexMap = new Map()

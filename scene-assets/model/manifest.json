@@ -1,0 +1,373 @@
+{
+  "min": [
+    -25.474907,
+    -38.743675,
+    -8.319507
+  ],
+  "max": [
+    27.912113,
+    15.198768,
+    8.055887
+  ],
+  "summit": [
+    0.402345,
+    -11.383224,
+    8.055887
+  ],
+  "tiles": [
+    {
+      "geometry": "0.mesh",
+      "texture": "0.webp",
+      "vertices": 162642,
+      "indices": 536595
+    },
+    {
+      "geometry": "1.mesh",
+      "texture": "1.webp",
+      "vertices": 83865,
+      "indices": 254802
+    },
+    {
+      "geometry": "2.mesh",
+      "texture": "2.webp",
+      "vertices": 28948,
+      "indices": 51483
+    },
+    {
+      "geometry": "3.mesh",
+      "texture": "3.webp",
+      "vertices": 8692,
+      "indices": 9873
+    },
+    {
+      "geometry": "4.mesh",
+      "texture": "4.webp",
+      "vertices": 134495,
+      "indices": 412626
+    },
+    {
+      "geometry": "5.mesh",
+      "texture": "5.webp",
+      "vertices": 119834,
+      "indices": 324072
+    },
+    {
+      "geometry": "6.mesh",
+      "texture": "6.webp",
+      "vertices": 72433,
+      "indices": 168780
+    },
+    {
+      "geometry": "7.mesh",
+      "texture": "7.webp",
+      "vertices": 8418,
+      "indices": 11412
+    },
+    {
+      "geometry": "8.mesh",
+      "texture": "8.webp",
+      "vertices": 11202,
+      "indices": 12942
+    },
+    {
+      "geometry": "9.mesh",
+      "texture": "9.webp",
+      "vertices": 128036,
+      "indices": 385170
+    },
+    {
+      "geometry": "10.mesh",
+      "texture": "10.webp",
+      "vertices": 116589,
+      "indices": 314694
+    },
+    {
+      "geometry": "11.mesh",
+      "texture": "11.webp",
+      "vertices": 58872,
+      "indices": 182748
+    },
+    {
+      "geometry": "12.mesh",
+      "texture": "12.webp",
+      "vertices": 19029,
+      "indices": 38196
+    },
+    {
+      "geometry": "13.mesh",
+      "texture": "13.webp",
+      "vertices": 26417,
+      "indices": 29535
+    },
+    {
+      "geometry": "14.mesh",
+      "texture": "14.webp",
+      "vertices": 134458,
+      "indices": 410262
+    },
+    {
+      "geometry": "15.mesh",
+      "texture": "15.webp",
+      "vertices": 46592,
+      "indices": 168498
+    },
+    {
+      "geometry": "16.mesh",
+      "texture": "16.webp",
+      "vertices": 68319,
+      "indices": 136467
+    },
+    {
+      "geometry": "17.mesh",
+      "texture": "17.webp",
+      "vertices": 52143,
+      "indices": 141549
+    },
+    {
+      "geometry": "18.mesh",
+      "texture": "18.webp",
+      "vertices": 19568,
+      "indices": 28155
+    },
+    {
+      "geometry": "19.mesh",
+      "texture": "19.webp",
+      "vertices": 8726,
+      "indices": 10176
+    },
+    {
+      "geometry": "20.mesh",
+      "texture": "20.webp",
+      "vertices": 11429,
+      "indices": 12645
+    },
+    {
+      "geometry": "21.mesh",
+      "texture": "21.webp",
+      "vertices": 75985,
+      "indices": 300375
+    },
+    {
+      "geometry": "22.mesh",
+      "texture": "22.webp",
+      "vertices": 18883,
+      "indices": 76014
+    },
+    {
+      "geometry": "23.mesh",
+      "texture": "23.webp",
+      "vertices": 16104,
+      "indices": 53271
+    },
+    {
+      "geometry": "24.mesh",
+      "texture": "24.webp",
+      "vertices": 30397,
+      "indices": 52800
+    },
+    {
+      "geometry": "25.mesh",
+      "texture": "25.webp",
+      "vertices": 8039,
+      "indices": 8625
+    },
+    {
+      "geometry": "26.mesh",
+      "texture": "26.webp",
+      "vertices": 124843,
+      "indices": 357900
+    },
+    {
+      "geometry": "27.mesh",
+      "texture": "27.webp",
+      "vertices": 164671,
+      "indices": 553008
+    },
+    {
+      "geometry": "28.mesh",
+      "texture": "28.webp",
+      "vertices": 69074,
+      "indices": 195369
+    },
+    {
+      "geometry": "29.mesh",
+      "texture": "29.webp",
+      "vertices": 37034,
+      "indices": 58698
+    },
+    {
+      "geometry": "30.mesh",
+      "texture": "30.webp",
+      "vertices": 52471,
+      "indices": 165261
+    },
+    {
+      "geometry": "31.mesh",
+      "texture": "31.webp",
+      "vertices": 19830,
+      "indices": 60243
+    },
+    {
+      "geometry": "32.mesh",
+      "texture": "32.webp",
+      "vertices": 29699,
+      "indices": 63480
+    },
+    {
+      "geometry": "33.mesh",
+      "texture": "33.webp",
+      "vertices": 15039,
+      "indices": 18387
+    },
+    {
+      "geometry": "34.mesh",
+      "texture": "34.webp",
+      "vertices": 127493,
+      "indices": 481623
+    },
+    {
+      "geometry": "35.mesh",
+      "texture": "35.webp",
+      "vertices": 16485,
+      "indices": 39840
+    },
+    {
+      "geometry": "36.mesh",
+      "texture": "36.webp",
+      "vertices": 9155,
+      "indices": 12162
+    },
+    {
+      "geometry": "37.mesh",
+      "texture": "37.webp",
+      "vertices": 8868,
+      "indices": 10344
+    },
+    {
+      "geometry": "38.mesh",
+      "texture": "38.webp",
+      "vertices": 132028,
+      "indices": 384189
+    },
+    {
+      "geometry": "39.mesh",
+      "texture": "39.webp",
+      "vertices": 38368,
+      "indices": 138171
+    },
+    {
+      "geometry": "40.mesh",
+      "texture": "40.webp",
+      "vertices": 24564,
+      "indices": 67926
+    },
+    {
+      "geometry": "41.mesh",
+      "texture": "41.webp",
+      "vertices": 35214,
+      "indices": 48618
+    },
+    {
+      "geometry": "42.mesh",
+      "texture": "42.webp",
+      "vertices": 12264,
+      "indices": 12972
+    },
+    {
+      "geometry": "43.mesh",
+      "texture": "43.webp",
+      "vertices": 150323,
+      "indices": 494991
+    },
+    {
+      "geometry": "44.mesh",
+      "texture": "44.webp",
+      "vertices": 47926,
+      "indices": 149565
+    },
+    {
+      "geometry": "45.mesh",
+      "texture": "45.webp",
+      "vertices": 64353,
+      "indices": 137037
+    },
+    {
+      "geometry": "46.mesh",
+      "texture": "46.webp",
+      "vertices": 36370,
+      "indices": 141237
+    },
+    {
+      "geometry": "47.mesh",
+      "texture": "47.webp",
+      "vertices": 89754,
+      "indices": 200367
+    },
+    {
+      "geometry": "48.mesh",
+      "texture": "48.webp",
+      "vertices": 149830,
+      "indices": 477765
+    },
+    {
+      "geometry": "49.mesh",
+      "texture": "49.webp",
+      "vertices": 58218,
+      "indices": 168702
+    },
+    {
+      "geometry": "50.mesh",
+      "texture": "50.webp",
+      "vertices": 48797,
+      "indices": 92547
+    },
+    {
+      "geometry": "51.mesh",
+      "texture": "51.webp",
+      "vertices": 63723,
+      "indices": 177693
+    },
+    {
+      "geometry": "52.mesh",
+      "texture": "52.webp",
+      "vertices": 30752,
+      "indices": 39795
+    },
+    {
+      "geometry": "53.mesh",
+      "texture": "53.webp",
+      "vertices": 3602,
+      "indices": 3867
+    },
+    {
+      "geometry": "54.mesh",
+      "texture": "54.webp",
+      "vertices": 143597,
+      "indices": 440907
+    },
+    {
+      "geometry": "55.mesh",
+      "texture": "55.webp",
+      "vertices": 55368,
+      "indices": 168102
+    },
+    {
+      "geometry": "56.mesh",
+      "texture": "56.webp",
+      "vertices": 48394,
+      "indices": 79596
+    },
+    {
+      "geometry": "57.mesh",
+      "texture": "57.webp",
+      "vertices": 11792,
+      "indices": 32322
+    },
+    {
+      "geometry": "58.mesh",
+      "texture": "58.webp",
+      "vertices": 16085,
+      "indices": 22731
+    }
+  ]
+}

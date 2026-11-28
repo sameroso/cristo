@@ -11,7 +11,8 @@ lerna-debug.log*
 node_modules/
 /dist/
 /dist-ssr/
-/scene-assets/
+/scene-assets/*
+!/scene-assets/model/
 *.tsbuildinfo
 
 # Oversized source mesh used by prepare:model

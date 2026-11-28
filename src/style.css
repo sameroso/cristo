@@ -1,0 +1,153 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #f1f1e7;
+  background: #161914;
+  color-scheme: dark;
+  font-synthesis: none;
+  --line: #353b31;
+  --muted: #aaafa0;
+  --accent: #d9e8a8;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body { margin: 0; min-width: 300px; }
+button { font: inherit; cursor: pointer; }
+button:focus-visible, canvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.app {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 66px 1fr;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 28px;
+  border-bottom: 1px solid var(--line);
+  letter-spacing: .12em;
+  font-size: 11px;
+}
+
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 650; }
+.brand span { color: var(--muted); }
+.brand .brand-mark { font-size: 24px; color: var(--accent); line-height: 1; }
+
+.workspace {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+}
+
+.panel {
+  padding: 32px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-weight: 400;
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+
+.controls { margin-top: 42px; }
+.controls h2 { margin: 0 0 10px; font-size: 12px; font-weight: 650; }
+
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  padding: 3px;
+  background: #20251d;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.mode-switch button {
+  padding: 8px 4px;
+  border: 0;
+  border-radius: 4px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 12px;
+}
+
+.mode-switch button:hover { color: #fff; }
+.mode-switch button[aria-pressed="true"] { background: var(--accent); color: #212719; font-weight: 650; }
+
+.bindings { margin: 11px 0 22px; font-size: 11px; }
+.bindings div { display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 34px; border-bottom: 1px solid var(--line); }
+.bindings dd { color: var(--muted); text-align: right; margin: 0; }
+kbd { font: inherit; padding: 2px 4px; border-radius: 3px; background: #292e24; }
+
+.reset, #retry {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #20251d;
+  color: inherit;
+  font-size: 12px;
+}
+
+.reset { margin-top: auto; align-self: flex-start; }
+.reset span { margin-right: 5px; font-size: 15px; }
+.reset:hover, #retry:hover { background: #2c3426; }
+
+.viewport {
+  isolation: isolate;
+  position: relative;
+  min-width: 0;
+  min-height: 400px;
+  overflow: hidden;
+  background: linear-gradient(170deg, #7d98a2 0%, #bbc9c6 62%, #d6d5ba 100%);
+}
+
+.viewport canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.viewport canvas:active { cursor: grabbing; }
+.viewport[data-camera="fly"] canvas { cursor: crosshair; }
+
+.loading {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  gap: 11px;
+  width: min(240px, 85%);
+  padding: 16px;
+  border: 1px solid #ffffff35;
+  border-radius: 8px;
+  background: #161914eb;
+  text-align: center;
+  font-size: 13px;
+}
+
+progress { width: 100%; height: 5px; accent-color: var(--accent); }
+.touch-controls { position: absolute; bottom: 14px; left: 14px; right: 14px; display: none; flex-wrap: wrap; gap: 4px; }
+.touch-controls button { width: 42px; height: 42px; color: white; background: #161914db; border: 1px solid #ffffff60; border-radius: 5px; touch-action: none; }
+
+@media (pointer: coarse) {
+  .touch-controls { display: flex; }
+}
+
+@media (max-width: 700px) {
+  .app { grid-template-rows: 48px 1fr; }
+  .topbar { padding: 0 14px; letter-spacing: .065em; font-size: 10px; }
+  .brand { gap: 5px; }
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+  .viewport { grid-row: 1; min-height: 55dvh; }
+  .panel { padding: 16px; border-right: 0; border-top: 1px solid var(--line); }
+  h1 { font-size: 34px; }
+  .desktop-break { display: none; }
+  .controls { margin-top: 16px; }
+}

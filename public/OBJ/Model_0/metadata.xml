@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelMetadata version="1">
+    <!--Spatial Reference System-->
+    <SRS>EPSG:31983</SRS>
+    <!--Origin in Spatial Reference System-->
+    <SRSOrigin>604714.9712752708,7790788.9969834276,1045.8299999994606</SRSOrigin>
+    <Texture>
+        <ColorSource>Visible</ColorSource>
+    </Texture>
+</ModelMetadata>

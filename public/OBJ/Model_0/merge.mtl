@@ -1,0 +1,413 @@
+newmtl 0
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_0_0.jpg
+newmtl 1
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_1_0.jpg
+newmtl 2
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_1_1.jpg
+newmtl 3
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_1_2.jpg
+newmtl 4
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_2_0.jpg
+newmtl 5
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_3_0.jpg
+newmtl 6
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_4_0.jpg
+newmtl 7
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_4_1.jpg
+newmtl 8
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_4_2.jpg
+newmtl 9
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_5_0.jpg
+newmtl 10
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_6_0.jpg
+newmtl 11
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_7_0.jpg
+newmtl 12
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_7_1.jpg
+newmtl 13
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_7_2.jpg
+newmtl 14
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_8_0.jpg
+newmtl 15
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_9_0.jpg
+newmtl 16
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_9_1.jpg
+newmtl 17
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_10_0.jpg
+newmtl 18
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_10_1.jpg
+newmtl 19
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_10_2.jpg
+newmtl 20
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_10_3.jpg
+newmtl 21
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_11_0.jpg
+newmtl 22
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_11_1.jpg
+newmtl 23
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_11_2.jpg
+newmtl 24
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_11_3.jpg
+newmtl 25
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_11_4.jpg
+newmtl 26
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_12_0.jpg
+newmtl 27
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_13_0.jpg
+newmtl 28
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_14_0.jpg
+newmtl 29
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_14_1.jpg
+newmtl 30
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_15_0.jpg
+newmtl 31
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_15_1.jpg
+newmtl 32
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_15_2.jpg
+newmtl 33
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_15_3.jpg
+newmtl 34
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_16_0.jpg
+newmtl 35
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_16_1.jpg
+newmtl 36
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_16_2.jpg
+newmtl 37
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_16_3.jpg
+newmtl 38
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_17_0.jpg
+newmtl 39
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_18_0.jpg
+newmtl 40
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_18_1.jpg
+newmtl 41
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_18_2.jpg
+newmtl 42
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_18_3.jpg
+newmtl 43
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_19_0.jpg
+newmtl 44
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_20_0.jpg
+newmtl 45
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_20_1.jpg
+newmtl 46
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_21_0.jpg
+newmtl 47
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_21_1.jpg
+newmtl 48
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_22_0.jpg
+newmtl 49
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_23_0.jpg
+newmtl 50
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_23_1.jpg
+newmtl 51
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_24_0.jpg
+newmtl 52
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_24_1.jpg
+newmtl 53
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_24_2.jpg
+newmtl 54
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_25_0.jpg
+newmtl 55
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_26_0.jpg
+newmtl 56
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_26_1.jpg
+newmtl 57
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_27_0.jpg
+newmtl 58
+Ka 1 1 1
+Kd 1 1 1
+d 1
+illum 1
+Ns 0
+map_Kd merge_27_1.jpg

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#161914" />
+    <title>Cristo Redentor · 3D Viewer</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span> CRISTO <span> / </span> 3D VIEWER</div>
+      </header>
+      <main class="workspace">
+        <aside class="panel" aria-label="Viewer controls">
+          <div class="title">
+            <h1>Cristo<br class="desktop-break" /> Redentor</h1>
+          </div>
+          <section class="controls" aria-labelledby="camera-label">
+            <h2 id="camera-label">Camera</h2>
+            <div class="mode-switch" role="group" aria-labelledby="camera-label">
+              <button type="button" id="orbit" aria-pressed="true">Orbit</button>
+              <button type="button" id="fly" aria-pressed="false">Free fly</button>
+            </div>
+            <dl class="bindings" id="orbit-help">
+              <div><dt>Orbit</dt><dd>Drag</dd></div>
+              <div><dt>Zoom</dt><dd>Scroll / pinch</dd></div>
+              <div><dt>Pan</dt><dd>Right-drag / two fingers</dd></div>
+            </dl>
+            <dl class="bindings" id="fly-help" hidden>
+              <div><dt>Look around</dt><dd>Drag</dd></div>
+              <div><dt>Move</dt><dd><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dd></div>
+              <div><dt>Descend / ascend</dt><dd><kbd>Q</kbd> <kbd>E</kbd></dd></div>
+              <div><dt>Move faster</dt><dd><kbd>Shift</kbd></dd></div>
+            </dl>
+          </section>
+          <button class="reset" type="button" id="reset"><span aria-hidden="true">↺</span> Reset view</button>
+        </aside>
+        <section class="viewport" id="viewport" aria-label="Interactive 3D model of Cristo Redentor">
+          <div class="loading" id="loading" role="status">
+            <span id="load-label">Loading model</span>
+            <progress id="progress" value="0" max="1" aria-label="Model loading progress"></progress>
+            <button id="retry" type="button" hidden>Reload viewer</button>
+          </div>
+          <div class="touch-controls" id="touch-controls" aria-label="Free fly movement" hidden>
+            <button type="button" data-key="KeyW" aria-label="Move forward">↑</button>
+            <button type="button" data-key="KeyA" aria-label="Move left">←</button>
+            <button type="button" data-key="KeyS" aria-label="Move backward">↓</button>
+            <button type="button" data-key="KeyD" aria-label="Move right">→</button>
+            <button type="button" data-key="KeyQ" aria-label="Descend">−</button>
+            <button type="button" data-key="KeyE" aria-label="Ascend">+</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
